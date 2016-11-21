@@ -2,4 +2,4 @@ Welcome to the wifidump wiki!
 
 Pages:
 
-[How to git]
+* [[How to git|how-to-git]]
