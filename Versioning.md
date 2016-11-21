@@ -1,0 +1,1 @@
+Suggestion is to use [[Semantic Versioning | http://semver.org]]. The Version will be changed in the release branch.
